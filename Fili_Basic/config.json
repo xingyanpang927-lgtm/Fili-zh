@@ -1,0 +1,24 @@
+{
+    "slots": {
+        "Slot_A": "Project A",
+        "Slot_B": "Project B",
+        "Slot_C": "Project C"
+    },
+    "active_slot": "Slot_A",
+    "target_slot": "Slot_A",
+    "brain_context": "",
+    "template": {
+        "path": "/Users/xingyanpang/Desktop/Fili_Vault/Fili_NO_AI/01_Template/Template.indd",
+        "capacity_map": {
+            "4": 3,
+            "5": 9,
+            "6": 6,
+            "7": 3,
+            "8": 1,
+            "9": 4,
+            "10": 3,
+            "11": 8,
+            "12": 1
+        }
+    }
+}

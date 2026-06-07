@@ -1,0 +1,62 @@
+# ── Fili vault .gitignore ───────────────────────────────────────────────
+# Keep the repo to scripts + structure only. Never commit images, caches,
+# generated blueprints, or personal materials.
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# User-supplied images / media (never distribute)
+00_Raw_Drop/*
+!00_Raw_Drop/.gitkeep
+03_Materials/**/*.jpg
+03_Materials/**/*.jpeg
+03_Materials/**/*.png
+03_Materials/**/*.webp
+03_Materials/**/*.heic
+03_Materials/**/*.dng
+03_Materials/**/*.gif
+03_Materials/**/*.psd
+03_Materials/**/*.tif
+03_Materials/**/*.tiff
+03_Materials/**/*.bmp
+03_Materials/**/*.exr
+03_Materials/**/*.avif
+03_Materials/**/*.pdf
+03_Materials/**/*.mov
+03_Materials/**/*.mp4
+
+# Templates (large / personal — ship a clean sample separately if desired)
+01_Template/*.indd
+01_Template/*.indt
+
+# Generated artifacts
+04_Blueprint/_oriented/
+04_Blueprint/ai_cache.json
+04_Blueprint/last_run.json
+04_Blueprint/latest.txt
+04_Blueprint/template_scan.json
+04_Blueprint/layout_data_v5_*.json
+04_Blueprint/taxonomy.json
+
+# Claude project-local data
+.claude/
+
+# macOS Finder icon sidecar (set by NSWorkspace icon API)
+Icon
+
+# Template .indd files (personal, large — see placeholder text file instead)
+**/*.indd
+**/*.indt
+
+# Finder icon sidecar written by NSWorkspace
+Icon
+
+# All image/media variants inside Materials (case-insensitive catch-all)
+Fili_Basic/03_Materials/**
+Fili_Ollama/03_Materials/**
+Fili_Claude/03_Materials/**
+!**/03_Materials/**/.gitkeep

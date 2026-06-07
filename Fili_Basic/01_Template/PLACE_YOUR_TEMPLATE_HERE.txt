@@ -1,0 +1,12 @@
+Put your InDesign template (.indd) here, then open it in InDesign
+(or set its path in the control panel's TEMPLATE section).
+
+Your template's frames MUST be named:
+  Img_01 ... Img_NN   image slots (rectangles) — count per page = that page's capacity
+  PageTitle           big-four category title
+  PageTitle#3         material / thematic subfolder name
+  PageTitle#4         reserved for your own manual text (never written)
+  ProjectName         slot project name
+  Citation            caption block
+
+Then click 'Scan Template' in the control panel to auto-fill the capacity map.
